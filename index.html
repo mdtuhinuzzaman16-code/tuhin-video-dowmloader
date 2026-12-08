@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Tuhin Video Downloader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="logo">▶</div>
+      <div>
+        <h1>Tuhin <span>Video Downloader</span></h1>
+        <p>Public video link helper</p>
+      </div>
+      <span class="free">FREE</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">SIMPLE • FAST • MOBILE FRIENDLY</div>
+      <h2>ভিডিও লিংক দিন</h2>
+      <p class="intro">Facebook-এর পাবলিক ভিডিওর লিংক পেস্ট করে প্রিভিউ দেখুন এবং মূল পোস্ট খুলুন।</p>
+
+      <form id="videoForm" novalidate>
+        <label for="videoUrl">Facebook ভিডিও URL</label>
+        <div class="url-box">
+          <input id="videoUrl" type="url" placeholder="https://www.facebook.com/..." autocomplete="url">
+          <button type="button" id="pasteBtn" class="paste">Paste</button>
+        </div>
+        <button class="primary" type="submit">লিংক যাচাই করুন <span>→</span></button>
+        <p id="message" class="message" role="status">শুধু আপনার দেখার/ব্যবহারের অনুমতি আছে এমন ভিডিওর লিংক দিন।</p>
+      </form>
+    </section>
+
+    <section id="result" class="result hidden">
+      <div class="section-title">
+        <h3>ভিডিও প্রিভিউ</h3>
+        <span class="status">লিংক যাচাই হয়েছে</span>
+      </div>
+      <div class="preview" id="preview">
+        <div class="preview-placeholder">
+          <div class="play">▶</div>
+          <p>Facebook-এর এমবেড প্রিভিউ এখানে লোড হবে</p>
+        </div>
+      </div>
+      <a id="openFacebook" class="primary link-button" href="#" target="_blank" rel="noopener noreferrer">Facebook-এ ভিডিও খুলুন ↗</a>
+      <div class="notice">
+        <strong>ডাউনলোড সম্পর্কে</strong>
+        <p>Facebook সব পাবলিক ভিডিওর জন্য সরাসরি ডাউনলোড সুবিধা দেয় না। এই ওয়েব অ্যাপ কোনো লগইন, কুকি বা নিরাপত্তা ব্যবস্থা বাইপাস করে না। ভিডিওর মালিক/প্ল্যাটফর্ম ডাউনলোডের অনুমতি দিলে Facebook-এর দেওয়া ডাউনলোড অপশন ব্যবহার করুন।</p>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature"><span>📱</span><div><b>মোবাইল উপযোগী</b><small>ফোন ও কম্পিউটার—দুটিতেই</small></div></div>
+      <div class="feature"><span>🔒</span><div><b>নিরাপদ ব্যবহার</b><small>Facebook পাসওয়ার্ড চায় না</small></div></div>
+      <div class="feature"><span>🆓</span><div><b>ফ্রি প্রজেক্ট</b><small>কোনো পেইড লাইব্রেরি নেই</small></div></div>
+    </section>
+
+    <footer>Made with care by <b>Tuhin</b> · Version 1.0</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
